@@ -90,14 +90,22 @@ export default function About() {
             </div>
           </Reveal>
 
-          {/* ===== EXPERIENCE ===== */}
+          {/* ===== Experience & Achievements (have to add all the details of each and every project then deploy it shhhhhh)===== */}
+          
           <Reveal delay={0.2}>
             <span className="text-sm tracking-[0.2em] text-gray-400 uppercase font-medium block mb-8">
               Experience
             </span>
             <div className="space-y-10 mb-20">
-
               <div className="relative pl-6 border-l-2" style={{ borderColor: "#ff5722" }}>
+            <div className="flex flex-col md:flex-row md:justify-between md:items-baseline gap-1">
+              <h3 className="text-xl md:text-2xl font-bold">1st Place, GDG Hackathon</h3>
+              <span className="text-sm text-gray-500 tracking-widest uppercase">2026</span>
+            </div>
+            <p className="text-gray-400 mt-1">Built a college management web app that placed first.</p>
+          </div>
+
+              <div className="relative pl-6 border-l-2 border-gray-700" >
                 <div className="flex flex-col md:flex-row md:justify-between md:items-baseline gap-1">
                   <h3 className="text-xl md:text-2xl font-bold">
                     Head of Event Management
@@ -135,7 +143,7 @@ export default function About() {
             </span>
             <div className="flex flex-wrap gap-3 mb-16">
               {[
-                "Node.js", "Express", "MongoDB", "PostgreSQL", "SQL","REST APIs",
+                "Node.js", "Express", "MongoDB", "PostgreSQL", "SQL", "REST APIs",
                 "Docker", "Git", "React", "System Design", "Java", "Tailwind CSS",
               ].map((skill) => (
                 <span
@@ -166,7 +174,7 @@ export default function About() {
                 className="text-sm tracking-widest uppercase border border-gray-700 px-6 py-3 rounded-full hover:border-orange-500 hover:text-orange-500 transition-colors"
               >
                 Resume ↗
-                
+
               </a>
             </div>
           </Reveal>

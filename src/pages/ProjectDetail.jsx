@@ -27,7 +27,11 @@ export default function ProjectDetail() {
       {/* ===== TITLE + SHORT DESCRIPTION ===== */}
       <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mt-8 mb-4">{project.title}</h1>
       <p className="text-gray-400 text-lg md:text-xl max-w-2xl mb-12">{project.shortDescription}</p>
-
+      {project.achievement && (
+        <p className="text-sm tracking-widest uppercase mb-8" style={{ color: "#ff5722" }}>
+          ★ {project.achievement}
+        </p>
+      )}
       {/* ===== METADATA ROW ===== */}
       <div className="flex flex-wrap gap-x-10 gap-y-2 text-sm tracking-widest text-gray-500 uppercase border-t border-b border-gray-800 py-6 mb-16">
         <div>
@@ -43,7 +47,13 @@ export default function ProjectDetail() {
           {project.year}
         </div>
       </div>
-
+      {project.screenshots?.[0] && (
+        <img
+          src={project.screenshots[0]}
+          alt={`${project.title} main screenshot`}
+          className="w-full rounded-lg border border-gray-800 mb-16"
+        />
+      )}
       {/* ===== OVERVIEW ===== */}
       <section className="mb-16 max-w-2xl">
         <h2 className="text-sm tracking-[0.2em] text-gray-400 uppercase font-medium mb-4">Overview</h2>
@@ -91,7 +101,22 @@ export default function ProjectDetail() {
         <h2 className="text-sm tracking-[0.2em] text-gray-400 uppercase font-medium mb-4">What I Learned</h2>
         <p className="text-gray-300 text-lg leading-relaxed">{project.learnings}</p>
       </section>
-
+      {project.screenshots?.length > 1 && (
+        <section className="mb-16">
+          <h2 className="text-sm tracking-[0.2em] text-gray-400 uppercase font-medium mb-4">Screenshots</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {project.screenshots.slice(1).map((src, i) => (
+              <img
+                key={src}
+                src={src}
+                alt={`${project.title} screenshot ${i + 2}`}
+                loading="lazy"
+                className="w-full rounded-lg border border-gray-800"
+              />
+            ))}
+          </div>
+        </section>
+      )}
       {/* ===== LINKS: sirf wahi dikhao jo real hain ===== */}
       <section className="mb-24 flex flex-wrap gap-6">
         {project.liveLink && (
