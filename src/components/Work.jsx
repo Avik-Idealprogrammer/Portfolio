@@ -20,8 +20,8 @@ export const projects = [
     challenge: "Hackathon ke time pressure mein sabse mushkil kya tha.",
     solution: "Kaise solve kiya.",
     learnings: "Kya seekha.",
-    githubLink: "",
-    liveLink: "",
+    githubLink: "https://github.com/Avik-Idealprogrammer/CAMPYX",
+    liveLink: "https://campyx-1.onrender.com/",
   },
   {
     id: "nest-living",
